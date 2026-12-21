@@ -128,7 +128,8 @@ GitHub-knop of een speelbare versie.
       daarna een bedankmelding; er wordt niets verzonden. Kies een dienst (bijv. Formspree of
       een `mailto:`-fallback).
 - [ ] **Budget Buddy (project 6) controleren.** De pagina noemt 9 controllers / 6 entities /
-      een Dashboard-stub; de lokale kopie heeft 11 / 7 en geen DashboardController.
+      een Dashboard-stub; de lokale kopie heeft 11 / 7 en geen DashboardController. Afspraak:
+      aanhouden wat GitHub toont; die repo was vanuit de cloud niet leesbaar.
 - [ ] Nagaan of `main` automatisch op de live site komt (hosting/deploy vastleggen in sectie 2).
 - [ ] Testen in Safari en op een echte telefoon.
 - [ ] Grote afbeeldingen verkleinen (o.a. `selfie-Ahmed.jpg` 5,1 MB,
